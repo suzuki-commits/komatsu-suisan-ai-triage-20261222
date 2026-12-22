@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>小松水産株式会社 様 業務AIトリアージ｜株式会社コミクス</title>
+<style>
+:root {
+  --blue:#0068B6; --ver:#FB4113; --ink:#221714; --navy:#1B2A4A; --muted:#5F6B7E; --hair:#DCE2EA;
+  --paper:#FFFFFF; --cloud:#F4F6FA;
+  --auto:#1E7A5E; --auto-t:#E6F2EE; --collab:#2B5797; --collab-t:#E7EEF8; --human:#8C3461; --human-t:#F5E8EF;
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; color:var(--ink); background:var(--cloud);
+  font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo",sans-serif;
+  font-size:17px; line-height:1.8; font-feature-settings:"palt"; line-break:strict; overflow-wrap:anywhere; }
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+header.hero { background:var(--navy); color:#fff; border-left:12px solid var(--ver); }
+.hero .wrap { padding-top:56px; padding-bottom:48px; }
+.kicker { color:#E3B448; letter-spacing:.22em; font-weight:700; font-size:14px; }
+.kicker::after { content:""; display:block; width:120px; height:3px; background:var(--ver); margin-top:14px; }
+.hero h1 { font-size:clamp(32px,5.4vw,56px); line-height:1.2; margin:26px 0 10px; letter-spacing:.01em; }
+.hero .lead { color:#C4CCDC; font-size:clamp(16px,2.2vw,21px); margin:0 0 28px; }
+.hero .addr { font-size:clamp(20px,2.8vw,26px); font-weight:700; border-top:1px solid #3A4766; padding-top:22px; margin:0; }
+.hero .meta { color:#9AA6B8; font-size:15px; margin-top:10px; }
+main { padding:8px 0 40px; }
+section { background:var(--paper); margin:28px 0; padding:36px 40px; border-radius:6px; box-shadow:0 1px 3px rgba(27,42,74,.08); }
+h2 { font-size:clamp(22px,3vw,28px); margin:0 0 22px; color:var(--navy); line-height:1.35;
+  display:flex; align-items:baseline; gap:14px; border-bottom:2px solid var(--hair); padding-bottom:12px; }
+h2 .sec { color:var(--ver); font-size:.75em; font-weight:800; letter-spacing:.06em; white-space:nowrap; flex-shrink:0; }
+.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.card { background:var(--cloud); border-top:8px solid; padding:18px 22px; border-radius:4px; }
+.card.auto { border-color:var(--auto); } .card.collab { border-color:var(--collab); } .card.human { border-color:var(--human); }
+.card-label { font-weight:800; font-size:19px; }
+.card.auto .card-label { color:var(--auto); } .card.collab .card-label { color:var(--collab); } .card.human .card-label { color:var(--human); }
+.card-num { font-size:58px; font-weight:800; line-height:1.1; margin-top:6px; }
+.card-num span { font-size:16px; font-weight:400; color:var(--muted); margin-left:14px; }
+.summary { margin-top:22px; background:var(--cloud); border-left:8px solid var(--ver); padding:18px 24px; font-size:19px; }
+.summary b { color:var(--ver); display:block; font-size:16px; }
+.overview .company { font-size:24px; font-weight:800; color:var(--navy); margin:0; }
+.overview .industry { color:var(--muted); font-weight:700; border-left:6px solid var(--ver); padding-left:12px; margin:8px 0 18px; }
+.overview p.body { font-size:18px; margin:0 0 10px; }
+.overview .ref { color:var(--muted); font-size:14px; }
+.tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+table { border-collapse:collapse; width:100%; min-width:640px; font-size:15.5px; }
+th { background:var(--navy); color:#fff; text-align:left; padding:10px 12px; font-size:15px; white-space:nowrap; }
+td { padding:10px 12px; border-bottom:1px solid var(--hair); vertical-align:top; }
+tbody tr:nth-child(even) td { background:#F7F9FC; }
+td.name { font-weight:700; min-width:200px; }
+td .sub { font-weight:400; color:var(--muted); font-size:13.5px; line-height:1.6; margin-top:2px; }
+td.num, th.num { text-align:center; white-space:nowrap; width:64px; }
+td.strong { font-weight:800; }
+td.muted { color:var(--muted); font-size:14.5px; }
+.badge { display:inline-block; white-space:nowrap; font-weight:800; font-size:14px; padding:2px 10px; border-radius:999px; }
+.badge.auto { color:var(--auto); background:var(--auto-t); } .badge.collab { color:var(--collab); background:var(--collab-t); } .badge.human { color:var(--human); background:var(--human-t); }
+.band { margin:0 0 14px; padding:10px 16px; font-weight:700; border-radius:4px; }
+.band.auto { color:var(--auto); background:var(--auto-t); } .band.collab { color:var(--collab); background:var(--collab-t); } .band.human { color:var(--human); background:var(--human-t); }
+.tbl.auto th { background:var(--auto); } .tbl.collab th { background:var(--collab); } .tbl.human th { background:var(--human); }
+.axis-note { margin:0 0 12px; color:var(--muted); font-weight:700; font-size:15.5px; }
+.matrix { display:grid; grid-template-columns:72px repeat(5,1fr); grid-template-rows:repeat(5,minmax(96px,auto)) auto; }
+.rh, .ch { color:var(--muted); font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; gap:4px; }
+.rh b, .ch b { color:var(--navy); font-size:20px; }
+.ch { padding-top:8px; }
+.cell { background:var(--cloud); border-left:1px solid var(--hair); border-top:1px solid var(--hair); padding:8px 6px; display:flex; flex-direction:column; gap:8px; align-items:center; justify-content:center; }
+.cell:nth-child(6n) { border-right:1.5px solid #8E9AAD; }
+.rh + .cell { border-left:1.5px solid #8E9AAD; }
+.matrix > .cell:nth-child(-n+6) { border-top:1.5px solid #8E9AAD; }
+.matrix > .cell:nth-child(n+26):nth-child(-n+30) { border-bottom:1.5px solid #8E9AAD; }
+.cell.qw { background:var(--auto-t); }
+.bub-wrap { display:flex; flex-direction:column; align-items:center; width:100%; }
+.bub { width:40px; height:40px; border-radius:50%; color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; border:2px solid #fff; box-shadow:0 1px 2px rgba(0,0,0,.2); }
+.bub.auto { background:var(--auto); } .bub.collab { background:var(--collab); }
+.bub-name { font-size:13.5px; line-height:1.4; text-align:center; margin-top:3px; word-break:keep-all; }
+@media (min-width:761px) { .tbl td.name { white-space:nowrap; } }
+.legend { display:flex; flex-wrap:wrap; gap:8px 22px; margin-top:14px; font-size:14.5px; color:var(--muted); }
+.legend i { display:inline-block; width:14px; height:14px; border-radius:50%; vertical-align:-2px; margin-right:6px; }
+.legend i.auto { background:var(--auto); } .legend i.collab { background:var(--collab); }
+.legend i.qw { border-radius:2px; background:var(--auto-t); border:1px solid var(--auto); }
+.phases { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.phase { background:var(--cloud); border-radius:4px; overflow:hidden; }
+.ph-head { color:#fff; padding:14px 18px; }
+.phase.auto .ph-head { background:var(--auto); } .phase.collab .ph-head { background:var(--collab); } .phase.human .ph-head { background:var(--human); }
+.ph-no { font-weight:800; letter-spacing:.12em; font-size:20px; }
+.ph-label { font-weight:700; color:#F2E8DC; }
+.ph-desc { color:var(--muted); font-size:14.5px; margin:12px 18px 6px; line-height:1.6; }
+.phase ul { list-style:none; margin:0; padding:4px 18px 16px; }
+.phase li { display:flex; justify-content:space-between; gap:10px; border-bottom:1px dashed var(--hair); padding:7px 0; font-size:15.5px; }
+.phase li b { color:var(--muted); font-size:13px; white-space:nowrap; }
+.phase li b::before { content:"優先 "; font-weight:400; }
+ol.actions { list-style:none; margin:0; padding:0; }
+ol.actions li { display:flex; gap:18px; align-items:flex-start; padding:14px 0; border-bottom:1px solid var(--hair); }
+ol.actions .no { flex:none; width:46px; height:46px; border-radius:50%; background:var(--navy); color:#fff; border:3px solid var(--ver); font-weight:800; font-size:20px; display:flex; align-items:center; justify-content:center; }
+ol.actions p { margin:4px 0 0; font-size:18px; }
+ul.plain { margin:0; padding-left:1.3em; }
+ul.plain li { margin:6px 0; }
+ul.plain a { color:var(--blue); }
+h3 { font-size:19px; color:var(--navy); margin:26px 0 8px; }
+footer { text-align:center; color:var(--muted); font-size:13.5px; padding:10px 0 40px; }
+@media (max-width:760px) {
+  body { font-size:16px; }
+  .wrap { padding:0 14px; }
+  section { padding:24px 18px; margin:18px 0; }
+  .cards, .phases { grid-template-columns:1fr; }
+  .card-num { font-size:44px; }
+  .matrix { grid-template-rows:repeat(5,minmax(64px,auto)); }
+  .bub-wrap { width:auto; }
+  .bub-name { display:none; }
+  .bub { width:32px; height:32px; font-size:14px; }
+  .matrix { grid-template-columns:44px repeat(5,1fr); }
+  .rh, .ch { font-size:11px; flex-direction:column; gap:0; }
+  .rh b, .ch b { font-size:16px; }
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="kicker">BUSINESS AUTOMATION TRIAGE</div>
+  <h1>小松水産株式会社</h1>
+  <p class="lead">業務 AI トリアージ ─ 自動化 / 協働 / 人間専任の分類と優先度設計</p>
+  <p class="addr">小松 礼子 様 へのご提言</p>
+  <div class="meta">分析日　2026-12-22　｜　水産加工（しらす・干物の製造販売）／直売店・EC運営　｜　作成　株式会社コミクス</div>
+</div></header>
+<main><div class="wrap">
+
+<section id="summary"><h2><span class="sec">01</span>エグゼクティブサマリ</h2>
+  <div class="cards"><div class="card auto"><div class="card-label">🤖 自動化推奨</div><div class="card-num">6<span>／ 17 件中</span></div></div><div class="card collab"><div class="card-label">🤝 協働</div><div class="card-num">7<span>／ 17 件中</span></div></div><div class="card human"><div class="card-label">👤 人間専任</div><div class="card-num">4<span>／ 17 件中</span></div></div></div>
+  <div class="summary"><b>総括</b>貴社業務17件を棚卸しし、自動化推奨6件・協働7件・人間専任4件に分類。最優先は、定期便・ギフトの販促案、商品ページ・投稿文、取引先向け提案書。いずれも既存のAIツールで小さく始められる。衛生・製造記録や受注データの集計は次の段階で着手。浜での目利き、価格交渉、出荷の最終判断、人の育成は人が担い、品質の強みを守る。</div>
+</section>
+
+<section id="overview" class="overview"><h2><span class="sec">02</span>事業概要</h2>
+  <p class="company">小松水産株式会社</p>
+  <p class="industry">業種　水産加工（しらす・干物の製造販売）／直売店・EC運営</p>
+  <p class="body">1933年（昭和8年）創業、茨城県日立市の水産加工会社。久慈浜で水揚げされたしらすを競り落とし、釜茹でと乾燥を経て製品にする。いかかば、さんまみりん干しなどの加工品も製造販売。直売店「しらすパーク」と公式オンラインストア（定期便・ギフトあり）で消費者に直接販売する。ISO 22000といばらきHACCPを取得し、原料から製品までを一括管理。会社概要にはタイ・ベトナムの関連会社も掲載されている。</p>
+  <p class="ref">参照 URL　<a href="https://www.shirasu.com/" target="_blank" rel="noopener">https://www.shirasu.com/</a></p>
+</section>
+
+<section id="map"><h2><span class="sec">03</span>業務棚卸し 全体マップ</h2>
+  <div class="tbl-wrap"><table><thead><tr><th>業務</th><th>分類</th><th class="num">売上</th><th class="num">難易度</th><th class="num">優先度</th></tr></thead>
+  <tbody><tr><td class="name">問い合わせ一次対応<div class="sub">オンラインストアと直売店に届く、配送・商品・営業日などの質問への返信</div></td><td><span class="badge auto">🤖 自動化推奨</span></td><td class="num">4</td><td class="num">2</td><td class="num strong">6</td></tr><tr><td class="name">受注・出荷データの転記<div class="sub">オンラインストアなどの注文を、出荷指示・送り状・売上表へ写す作業</div></td><td><span class="badge auto">🤖 自動化推奨</span></td><td class="num">3</td><td class="num">3</td><td class="num strong">3</td></tr><tr><td class="name">衛生・製造記録の集計<div class="sub">温度・時間・清掃などの記録をまとめ、点検や審査に備える作業</div></td><td><span class="badge auto">🤖 自動化推奨</span></td><td class="num">3</td><td class="num">3</td><td class="num strong">3</td></tr><tr><td class="name">在庫・賞味期限アラート<div class="sub">原料・製品の在庫量と期限を見て、補充や売り切りの時期を知らせる</div></td><td><span class="badge auto">🤖 自動化推奨</span></td><td class="num">3</td><td class="num">4</td><td class="num strong">2</td></tr><tr><td class="name">経費・請求の仕訳下処理<div class="sub">領収書・請求書の読み取りと勘定科目の仮付け</div></td><td><span class="badge auto">🤖 自動化推奨</span></td><td class="num">2</td><td class="num">2</td><td class="num strong">2</td></tr><tr><td class="name">原料・製品の履歴検索<div class="sub">ロット番号から、原料・製造日・出荷先をたどる照会への対応</div></td><td><span class="badge auto">🤖 自動化推奨</span></td><td class="num">2</td><td class="num">4</td><td class="num strong">0</td></tr><tr><td class="name">定期便・ギフトの販促案<div class="sub">季節や購入履歴に合わせた、定期便・贈答用商品の企画と案内</div></td><td><span class="badge collab">🤝 協働</span></td><td class="num">5</td><td class="num">2</td><td class="num strong">8</td></tr><tr><td class="name">商品ページ・投稿文作成<div class="sub">オンラインストアの商品説明と、SNS・ブログの投稿文づくり</div></td><td><span class="badge collab">🤝 協働</span></td><td class="num">4</td><td class="num">1</td><td class="num strong">7</td></tr><tr><td class="name">取引先向け提案書の作成<div class="sub">小売・食品メーカーなどへ出す、商品提案書と規格の説明資料</div></td><td><span class="badge collab">🤝 協働</span></td><td class="num">4</td><td class="num">1</td><td class="num strong">7</td></tr><tr><td class="name">海外向け商品資料の翻訳<div class="sub">海外の取引先や関連会社へ渡す、商品資料・メールの多言語化</div></td><td><span class="badge collab">🤝 協働</span></td><td class="num">4</td><td class="num">1</td><td class="num strong">7</td></tr><tr><td class="name">水揚げ・需要の見通し<div class="sub">水揚げの変動と販売の波を見ながら、製造量と仕入れ量の目安を立てる</div></td><td><span class="badge collab">🤝 協働</span></td><td class="num">4</td><td class="num">4</td><td class="num strong">4</td></tr><tr><td class="name">求人票・応募対応文作成<div class="sub">総合職・一般職・パートの募集文と、応募者への連絡文づくり</div></td><td><span class="badge collab">🤝 協働</span></td><td class="num">2</td><td class="num">1</td><td class="num strong">3</td></tr><tr><td class="name">外観検査の画像判定補助<div class="sub">製品に混じる異物や色・形のばらつきを見分ける検査の補助</div></td><td><span class="badge collab">🤝 協働</span></td><td class="num">2</td><td class="num">4</td><td class="num strong">0</td></tr><tr><td class="name">浜での競りと原料の目利き<div class="sub">水揚げされたしらすの鮮度と相場を見て、買い付けを決める</div></td><td><span class="badge human">👤 人間専任</span></td><td class="num">5</td><td class="num">—</td><td class="num strong">—</td></tr><tr><td class="name">主要取引先との価格交渉<div class="sub">取引条件・数量・価格を決める対面の商談</div></td><td><span class="badge human">👤 人間専任</span></td><td class="num">5</td><td class="num">—</td><td class="num strong">—</td></tr><tr><td class="name">品質と出荷の最終判断<div class="sub">製造ロットの合否と、異常が出たときの出荷停止の判断</div></td><td><span class="badge human">👤 人間専任</span></td><td class="num">5</td><td class="num">—</td><td class="num strong">—</td></tr><tr><td class="name">採用面接と職人の育成<div class="sub">人柄の見極めと、加工技術の伝承</div></td><td><span class="badge human">👤 人間専任</span></td><td class="num">3</td><td class="num">—</td><td class="num strong">—</td></tr></tbody></table></div>
+</section>
+
+<section id="automate"><h2><span class="sec">04</span>🤖 自動化推奨業務</h2><p class="band auto">AI / ツールで完全自動化または大半を代替できる業務。クイックウィンの源泉。</p><div class="tbl-wrap"><table class="tbl auto"><thead><tr><th>業務</th><th>AI 活用手法</th><th>分類の理由</th><th class='num'>優先</th></tr></thead><tbody><tr><td class="name">問い合わせ一次対応</td><td>Claudeに送料・日持ち・営業日の回答集を持たせ返信文を自動作成。例外だけ人へ回す</td><td class="muted">質問の型が決まっており、公開済みの案内文から回答を作れる</td><td class="num strong">6</td></tr><tr><td class="name">受注・出荷データの転記</td><td>ECの注文CSVを自動で取り込み、送り状データと日別の出荷一覧を作成</td><td class="muted">入力と出力の形式が決まっており、判断をほとんど伴わない</td><td class="num strong">3</td></tr><tr><td class="name">衛生・製造記録の集計</td><td>タブレット入力か帳票の写真をAI-OCRで読み取り、記入漏れと基準外の値を自動で一覧化</td><td class="muted">確認項目と基準値が決まっている。合否の最終判断は人に残す</td><td class="num strong">3</td></tr><tr><td class="name">在庫・賞味期限アラート</td><td>在庫表と販売実績を毎朝照合し、期限が近い品と欠品しそうな品をチャットへ自動通知</td><td class="muted">条件を決めれば機械的に判定できる。在庫データの整備が前提</td><td class="num strong">2</td></tr><tr><td class="name">経費・請求の仕訳下処理</td><td>会計ソフトのAI-OCRで証憑を読み取り、勘定科目の候補を自動入力。担当者は確認だけ</td><td class="muted">定型・反復の処理で、過去の仕訳から候補を出せる</td><td class="num strong">2</td></tr><tr><td class="name">原料・製品の履歴検索</td><td>製造記録と出荷記録をロット番号でつなぎ、照会文を入れると履歴を自動で一覧表示</td><td class="muted">検索条件が明確。ただし記録の電子化とロット番号の統一が前提</td><td class="num strong">0</td></tr></tbody></table></div></section>
+<section id="collaborate"><h2><span class="sec">05</span>🤝 協働業務</h2><p class="band collab">AI が下書き・分析し、人が判断・仕上げする業務。生産性と品質を両立。</p><div class="tbl-wrap"><table class="tbl collab"><thead><tr><th>業務</th><th>役割分担（AI / 人）</th><th>分類の理由</th><th class='num'>優先</th></tr></thead><tbody><tr><td class="name">定期便・ギフトの販促案</td><td>AI：購入履歴の傾向整理と企画案・案内文の作成／人：商品の組み合わせと価格の決定</td><td class="muted">案出しと文面はAIが速く、何を売るかは人が決めるべき</td><td class="num strong">8</td></tr><tr><td class="name">商品ページ・投稿文作成</td><td>AI：漁や製法のメモと写真から説明文・投稿文を下書き／人：味の表現と事実の確認</td><td class="muted">文章量が多い作業をAIが担い、現場の言葉は人が足す</td><td class="num strong">7</td></tr><tr><td class="name">取引先向け提案書の作成</td><td>AI：相手先の売場を調べ、構成案と文面を作成／人：提案商品・条件の決定と仕上げ</td><td class="muted">下調べと下書きはAI、相手に合わせた判断は人という分担が成り立つ</td><td class="num strong">7</td></tr><tr><td class="name">海外向け商品資料の翻訳</td><td>AI：英語・タイ語・ベトナム語の下訳と用語集の維持／人：表示規制と商品名の確認</td><td class="muted">下訳はAIで足りるが、食品表示の正確さは人の確認が要る</td><td class="num strong">7</td></tr><tr><td class="name">水揚げ・需要の見通し</td><td>AI：過去の水揚げ・販売・天候から週ごとの目安を試算／人：浜の状況を加えて決定</td><td class="muted">自然条件に左右されるため、試算はAI、決定は現場を知る人が担う</td><td class="num strong">4</td></tr><tr><td class="name">求人票・応募対応文作成</td><td>AI：職種ごとの求人票と応募者への返信文を下書き／人：条件の確認と送信</td><td class="muted">文面は定型化できるが、応募者への対応は人の目を通すべき</td><td class="num strong">3</td></tr><tr><td class="name">外観検査の画像判定補助</td><td>AI：カメラ画像から疑わしい箇所を表示／人：除去と合否の判断。小規模な試験から開始</td><td class="muted">見本画像の収集と精度の検証が先に必要で、見落としの責任は人が負う</td><td class="num strong">0</td></tr></tbody></table></div></section>
+<section id="human"><h2><span class="sec">06</span>👤 人間専任業務</h2><p class="band human">人の判断・信頼・創造性が本質で、AI に渡すべきでない業務。競争力の源泉。</p><div class="tbl-wrap"><table class="tbl human"><thead><tr><th>業務</th><th>人が担う理由</th><th class='num'>売上</th></tr></thead><tbody><tr><td class="name">浜での競りと原料の目利き</td><td>鮮度と相場をその場で見極める経験が、品質と原価を決めるため</td><td class="num">5</td></tr><tr><td class="name">主要取引先との価格交渉</td><td>長年の信頼関係と、その場の判断が取引の継続を左右するため</td><td class="num">5</td></tr><tr><td class="name">品質と出荷の最終判断</td><td>食の安全に対する責任を負う判断であり、AIには任せられないため</td><td class="num">5</td></tr><tr><td class="name">採用面接と職人の育成</td><td>人を見て育てる仕事であり、手仕事の技は人から人へ伝わるため</td><td class="num">3</td></tr></tbody></table></div></section>
+
+<section id="matrix"><h2><span class="sec">07</span>優先度マトリクス（売上インパクト × 実装難易度）</h2>
+  <p class="axis-note">縦軸＝売上インパクト（上ほど大きい）　／　横軸＝実装難易度（右ほど難しい）</p>
+  <div class="matrix"><div class="rh">売上<b>5</b></div><div class="cell qw"></div><div class="cell qw"><div class="bub-wrap"><div class="bub collab" title="定期便・ギフトの販促案">8</div><div class="bub-name">定期便・<wbr>ギフトの販促案</div></div></div><div class="cell qw"></div><div class="cell qw"></div><div class="cell"></div><div class="rh">売上<b>4</b></div><div class="cell qw"><div class="bub-wrap"><div class="bub collab" title="商品ページ・投稿文作成">7</div><div class="bub-name">商品ページ・<wbr>投稿文作成</div></div><div class="bub-wrap"><div class="bub collab" title="取引先向け提案書の作成">7</div><div class="bub-name">取引先向け提案書の作成</div></div><div class="bub-wrap"><div class="bub collab" title="海外向け商品資料の翻訳">7</div><div class="bub-name">海外向け商品資料の翻訳</div></div></div><div class="cell qw"><div class="bub-wrap"><div class="bub auto" title="問い合わせ一次対応">6</div><div class="bub-name">問い合わせ一次対応</div></div></div><div class="cell qw"></div><div class="cell"><div class="bub-wrap"><div class="bub collab" title="水揚げ・需要の見通し">4</div><div class="bub-name">水揚げ・<wbr>需要の見通し</div></div></div><div class="cell"></div><div class="rh">売上<b>3</b></div><div class="cell qw"></div><div class="cell"></div><div class="cell"><div class="bub-wrap"><div class="bub auto" title="受注・出荷データの転記">3</div><div class="bub-name">受注・<wbr>出荷データの転記</div></div><div class="bub-wrap"><div class="bub auto" title="衛生・製造記録の集計">3</div><div class="bub-name">衛生・<wbr>製造記録の集計</div></div></div><div class="cell"><div class="bub-wrap"><div class="bub auto" title="在庫・賞味期限アラート">2</div><div class="bub-name">在庫・<wbr>賞味期限アラート</div></div></div><div class="cell"></div><div class="rh">売上<b>2</b></div><div class="cell"><div class="bub-wrap"><div class="bub collab" title="求人票・応募対応文作成">3</div><div class="bub-name">求人票・<wbr>応募対応文作成</div></div></div><div class="cell"><div class="bub-wrap"><div class="bub auto" title="経費・請求の仕訳下処理">2</div><div class="bub-name">経費・<wbr>請求の仕訳下処理</div></div></div><div class="cell"></div><div class="cell"><div class="bub-wrap"><div class="bub auto" title="原料・製品の履歴検索">0</div><div class="bub-name">原料・<wbr>製品の履歴検索</div></div><div class="bub-wrap"><div class="bub collab" title="外観検査の画像判定補助">0</div><div class="bub-name">外観検査の画像判定補助</div></div></div><div class="cell"></div><div class="rh">売上<b>1</b></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="ch corner"></div><div class="ch">難易度<b>1</b></div><div class="ch">難易度<b>2</b></div><div class="ch">難易度<b>3</b></div><div class="ch">難易度<b>4</b></div><div class="ch">難易度<b>5</b></div></div>
+  <div class="legend"><span><i class="auto"></i>自動化推奨</span><span><i class="collab"></i>協働</span>
+  <span><i class="qw"></i>網掛け＝クイックウィン領域（優先度5以上・難易度4以下）</span>
+  <span>バブル内の数字＝優先度スコア（売上×2 − 難易度）</span></div>
+</section>
+
+<section id="roadmap"><h2><span class="sec">08</span>実装ロードマップ（3 フェーズ）</h2>
+  <div class="phases"><div class="phase auto"><div class="ph-head"><div class="ph-no">PHASE 1</div><div class="ph-label">クイックウィン</div></div><p class="ph-desc">高インパクト × 低難易度。早期成果で社内の納得を得る</p><ul><li><span>定期便・ギフトの販促案</span><b>8</b></li><li><span>商品ページ・投稿文作成</span><b>7</b></li><li><span>取引先向け提案書の作成</span><b>7</b></li><li><span>海外向け商品資料の翻訳</span><b>7</b></li><li><span>問い合わせ一次対応</span><b>6</b></li></ul></div><div class="phase collab"><div class="ph-head"><div class="ph-no">PHASE 2</div><div class="ph-label">本命</div></div><p class="ph-desc">中核業務を AI で変革。難易度中〜高だが効果大</p><ul><li><span>水揚げ・需要の見通し</span><b>4</b></li><li><span>受注・出荷データの転記</span><b>3</b></li><li><span>衛生・製造記録の集計</span><b>3</b></li><li><span>求人票・応募対応文作成</span><b>3</b></li><li><span>在庫・賞味期限アラート</span><b>2</b></li><li><span>経費・請求の仕訳下処理</span><b>2</b></li></ul></div><div class="phase human"><div class="ph-head"><div class="ph-no">PHASE 3</div><div class="ph-label">将来</div></div><p class="ph-desc">投資対効果を見て段階的に導入</p><ul><li><span>原料・製品の履歴検索</span><b>0</b></li><li><span>外観検査の画像判定補助</span><b>0</b></li></ul></div></div>
+</section>
+
+<section id="actions"><h2><span class="sec">09</span>小松 礼子 様 への推奨アクション</h2>
+  <ol class="actions"><li><span class="no">1</span><p>定期便とギフトの販促案を、次の贈答期に向けてAIと一緒に3案つくり、1案を試す</p></li><li><span class="no">2</span><p>商品ページと投稿文の下書きをAIに任せ、漁や製法のこだわりは現場の言葉で仕上げる</p></li><li><span class="no">3</span><p>取引先向け提案書のひな形を1つ決め、下調べと下書きをAIで行う流れをつくる</p></li><li><span class="no">4</span><p>よくある質問と回答を一覧にまとめ、問い合わせへの返信文をAIで自動作成する</p></li><li><span class="no">5</span><p>衛生・製造記録の現在の取り方を確認し、紙が残る帳票から電子化の順番を決める</p></li></ol>
+</section>
+
+<section id="sources"><h2><span class="sec">10</span>データソースと注意事項</h2>
+  <h3>データソース</h3><ul class="plain"><li>公式サイト トップページ　https://www.shirasu.com/</li><li>公式サイト 会社概要・沿革・採用情報　https://www.shirasu.com/company/</li><li>公式オンラインストア　https://ec.shirasu.com/</li><li>業界一般知識（水産加工・食品製造・直売店・ECの標準的な業務の流れ）</li><li>業務の一部と、売上・難易度の点数は、公開情報と業界一般知識による推定（貴社の実際の体制・工数は未確認）</li></ul>
+  <h3>注意事項</h3><ul class="plain"><li>本資料は公開情報および業界一般知識に基づく初期トリアージであり、実際の業務実態とは差異が生じる可能性があります。</li><li>優先度スコアは「売上インパクト × 2 − 実装難易度」で算出し、高売上 × 低難易度のクイックウィンを最上位に配置しています。</li><li>「人間専任」業務は AI に代替させず人が担うべき領域として意図的に残しています。提案全体の信頼性を担保する設計です。</li><li>導入難易度・効果は前提条件により変動します。Phase 1 着手後の実測値で Phase 2 以降を再評価することを推奨します。</li><li>具体的なツール選定・コスト試算は、対象業務のヒアリング後に個別精緻化します。</li></ul>
+</section>
+
+</div></main>
+<footer>© 株式会社コミクス（COMIX Inc.）　｜　業務 AI トリアージ</footer>
+</body>
+</html>
